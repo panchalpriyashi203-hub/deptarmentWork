@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharm-D Department | Parul Institute of Pharmacy</title>
+    <meta name="description" content="Doctor of Pharmacy: The Apex of Clinical Excellence. Experience the future of pharmaceutical education.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "sage": "#87A96B",
+                        "baby-blue": "#89CFF0",
+                        "pastel-pink": "#FFB6C1",
+                        "lavender": "#E6E6FA",
+                        "glassy-teal": "#40E0D0",
+                        "translucent-silver": "rgba(192, 192, 192, 0.7)",
+                        "hologram-blue": "rgba(64, 224, 208, 0.15)",
+                        "glass-bg": "rgba(255, 255, 255, 0.1)"
+                    },
+                    fontFamily: {
+                        "serif": ["Playfair Display", "serif"],
+                        "sans": ["Inter", "sans-serif"]
+                    },
+                    animation: {
+                        "float": "float 6s ease-in-out infinite",
+                        "pulse-glow": "pulse-glow 2s ease-in-out infinite",
+                        "scroll-float": "scroll-float 8s ease-in-out infinite",
+                        "snap-in": "snap-in 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55)",
+                        "hologram": "hologram 3s ease-in-out infinite"
+                    },
+                    keyframes: {
+                        "float": {
+                            "0%, 100%": { transform: "translateY(0px)" },
+                            "50%": { transform: "translateY(-20px)" }
+                        },
+                        "pulse-glow": {
+                            "0%, 100%": { opacity: 1 },
+                            "50%": { opacity: 0.7 }
+                        },
+                        "scroll-float": {
+                            "0%, 100%": { transform: "translateY(0px) rotateX(10deg)" },
+                            "50%": { transform: "translateY(-15px) rotateX(15deg)" }
+                        },
+                        "snap-in": {
+                            "0%": { transform: "scale(0.95)", opacity: 0 },
+                            "100%": { transform: "scale(1)", opacity: 1 }
+                        },
+                        "hologram": {
+                            "0%, 100%": { filter: "hue-rotate(0deg)" },
+                            "50%": { filter: "hue-rotate(20deg)" }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            image-rendering: -webkit-optimize-contrast;
+            image-rendering: crisp-edges;
+        }
+        
+        body {
+            overflow-x: hidden;
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .hologram-border {
+            border: 1px solid rgba(64, 224, 208, 0.3);
+            box-shadow: 0 0 20px rgba(64, 224, 208, 0.2),
+                        inset 0 0 20px rgba(64, 224, 208, 0.1);
+        }
+        
+        .smart-hover {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .smart-hover:hover {
+            transform: scale(1.05);
+            z-index: 10;
+        }
+        
+        .precision-transition {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .masonry-grid {
+            column-count: 3;
+            column-gap: 1rem;
+        }
+        
+        @media (max-width: 1024px) {
+            .masonry-grid { column-count: 2; }
+        }
+        
+        @media (max-width: 640px) {
+            .masonry-grid { column-count: 1; }
+        }
+        
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-white font-sans text-gray-800">
+    <header class="fixed w-full z-50 glass-effect">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 rounded-full bg-gradient-to-r from-glassy-teal to-baby-blue"></div>
+                    <span class="font-serif text-xl font-bold text-gray-800">Pharm-D</span>
+                    <span class="text-sm text-sage">Parul Institute</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" class="precision-transition font-medium hover:text-glassy-teal hover:scale-105">Home</a>
+                    <a href="#clinical-pulse" class="precision-transition font-medium hover:text-glassy-teal hover:scale-105">Clinical Pulse</a>
+                    <a href="#academics" class="precision-transition font-medium hover:text-glassy-teal hover:scale-105">Academics</a>
+                    <a href="#gallery" class="precision-transition font-medium hover:text-glassy-teal hover:scale-105">Student Life</a>
+                </div>
+                
+                <button class="md:hidden text-gray-800">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+        <div class="absolute inset-0 z-0">
+            <img 
+                src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&q=80&w=1920" 
+                alt="Futuristic pharmaceutical laboratory with floor-to-ceiling windows"
+                class="w-full h-full object-cover"
+                loading="eager"
+            />
+            <div class="absolute inset-0 bg-gradient-to-r from-gray-900/40 to-sage/10"></div>
+        </div>
+        
+        <div class="absolute inset-0 z-10 pointer-events-none">
+            <div class="absolute top-1/4 left-1/4 w-32 h-32 animate-float">
+                <div class="hologram-border rounded-lg bg-hologram-blue p-4">
+                    <div class="text-center text-white">
+                        <div class="text-sm font-bold">C9H8O4</div>
+                        <div class="text-xs">Aspirin</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="absolute top-1/3 right-1/4 w-40 h-40 animate-float" style="animation-delay: 1s">
+                <div class="hologram-border rounded-full bg-hologram-blue p-6">
+                    <div class="text-center text-white">
+                        <div class="text-2xl font-bold">98.7%</div>
+                        <div class="text-xs">Clinical Success</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="relative z-20 container mx-auto px-4 text-center">
+            <h1 class="font-serif text-5xl md:text-7xl font-bold mb-6 text-gray-900 leading-tight">
+                Doctor of Pharmacy:<br>
+                <span class="bg-gradient-to-r from-glassy-teal to-baby-blue bg-clip-text text-transparent">
+                    The Apex of Clinical Excellence
+                </span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-800 mb-8 max-w-3xl mx-auto font-medium">
+                Advanced Clinical Intelligence & Pharmaceutical Engineering
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <button class="px-8 py-3 bg-gradient-to-r from-sage to-glassy-teal text-white font-semibold rounded-lg precision-transition hover:scale-105 hover:shadow-xl">
+                    Explore Program
+                </button>
+                <button class="px-8 py-3 glass-effect text-gray-800 font-semibold rounded-lg precision-transition hover:scale-105">
+                    Virtual Tour
+                </button>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-30 animate-scroll-float">
+            <div class="glass-effect rounded-2xl p-6 w-80 hologram-border">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="font-serif font-bold text-gray-800">Department Pulse</h3>
+                    <div class="animate-pulse-glow text-glassy-teal">
+                        <i class="fas fa-satellite-dish"></i>
+                    </div>
+                </div>
+                <div class="space-y-3">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-2 h-2 rounded-full bg-pastel-pink"></div>
+                        <span class="text-sm">New: Advanced Pharmacology Lab Opening</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-2 h-2 rounded-full bg-baby-blue"></div>
+                        <span class="text-sm">Live: International Pharma Conference</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-2 h-2 rounded-full bg-sage"></div>
+                        <span class="text-sm">Report: 100% Placement Rate Achieved</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="clinical-pulse" class="py-20 bg-gradient-to-b from-white to-lavender/30">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold mb-4 text-gray-900">Clinical Pulse</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Real-time faculty achievements and department announcements.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="glass-effect rounded-2xl p-6 hologram-border animate-snap-in">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 bg-pastel-pink/20 text-pastel-pink rounded-full text-sm">Research</span>
+                        <span class="text-xs text-gray-500">2 hours ago</span>
+                    </div>
+                    <h3 class="font-bold text-lg mb-3">Breakthrough in Cancer Therapeutics</h3>
+                    <p class="text-gray-600 mb-4">Dr. Sharma's team discovers novel drug delivery mechanism</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <div class="w-8 h-8 rounded-full bg-gradient-to-r from-sage to-baby-blue"></div>
+                            <span class="text-sm">Dr. R. Sharma</span>
+                        </div>
+                        <div class="text-glassy-teal"><i class="fas fa-chart-line"></i></div>
+                    </div>
+                </div>
+
+                <div class="glass-effect rounded-2xl p-6 hologram-border animate-snap-in" style="animation-delay: 0.1s">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 bg-baby-blue/20 text-baby-blue rounded-full text-sm">Award</span>
+                        <span class="text-xs text-gray-500">1 day ago</span>
+                    </div>
+                    <h3 class="font-bold text-lg mb-3">National Pharma Excellence Award</h3>
+                    <p class="text-gray-600 mb-4">Department recognized for innovative curriculum design</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <div class="w-8 h-8 rounded-full bg-gradient-to-r from-pastel-pink to-lavender"></div>
+                            <span class="text-sm">Prof. A. Patel</span>
+                        </div>
+                        <div class="text-glassy-teal"><i class="fas fa-award"></i></div>
+                    </div>
+                </div>
+
+                <div class="glass-effect rounded-2xl p-6 hologram-border animate-snap-in" style="animation-delay: 0.2s">
+                    <div class="mb-4">
+                        <h3 class="font-bold text-lg mb-2">Department Metrics</h3>
+                        <div class="space-y-3">
+                            <div>
+                                <div class="flex justify-between text-sm mb-1"><span>Research Funding</span><span class="font-bold">₹2.4Cr</span></div>
+                                <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-gradient-to-r from-sage to-glassy-teal" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm mb-1"><span>Student Publications</span><span class="font-bold">47</span></div>
+                                <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-gradient-to-r from-baby-blue to-lavender" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="academics" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold mb-4 text-gray-900">Academics</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Interactive curriculum cards with ultra-clean icons.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-white to-lavender/30 rounded-2xl p-8 shadow-lg precision-transition hover:shadow-2xl hover:scale-105">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-r from-sage to-glassy-teal flex items-center justify-center mb-6">
+                        <i class="fas fa-pills text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-gray-900">Pharmacology</h3>
+                    <p class="text-gray-600 mb-6">Advanced study of drug actions and mechanisms.</p>
+                    <button class="w-full py-3 bg-gray-900 text-white font-semibold rounded-lg precision-transition hover:bg-gray-800">Explore Module</button>
+                </div>
+
+                <div class="bg-gradient-to-br from-white to-baby-blue/20 rounded-2xl p-8 shadow-lg precision-transition hover:shadow-2xl hover:scale-105">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-r from-baby-blue to-glassy-teal flex items-center justify-center mb-6">
+                        <i class="fas fa-flask text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-gray-900">Medicinal Chemistry</h3>
+                    <p class="text-gray-600 mb-6">Design and synthesis of pharmaceutical compounds.</p>
+                    <button class="w-full py-3 bg-gray-900 text-white font-semibold rounded-lg precision-transition hover:bg-gray-800">Explore Module</button>
+                </div>
+
+                <div class="bg-gradient-to-br from-white to-pastel-pink/20 rounded-2xl p-8 shadow-lg precision-transition hover:shadow-2xl hover:scale-105">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-r from-pastel-pink to-lavender flex items-center justify-center mb-6">
+                        <i class="fas fa-user-md text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-gray-900">Clinical Pharmacy</h3>
+                    <p class="text-gray-600 mb-6">Patient-centered care and therapeutic monitoring.</p>
+                    <button class="w-full py-3 bg-gray-900 text-white font-semibold rounded-lg precision-transition hover:bg-gray-800">Explore Module</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex justify-center items-center space-x-2 mb-6">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-r from-glassy-teal to-baby-blue"></div>
+                <div class="text-left">
+                    <div class="font-serif text-xl font-bold">Pharm-D</div>
+                    <div class="text-sm text-gray-400">Parul Institute of Pharmacy</div>
+                </div>
+            </div>
+            <p class="text-gray-400 max-w-md mx-auto">Where clinical precision meets high-tech pharmaceutical education.</p>
+        </div>
+    </footer>
+</body>
+</html>
